@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retailer Login | Parneka Fab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="top-announcement">
+        <span>Wholesale Range: ₹350 to ₹2,550</span>
+        <span class="pill-badge">MOQ: 1 Set (4-5 Pcs)</span>
+        <span>Outlets: E-61 &amp; E-63, Lajpat Nagar-4</span>
+    </div>
+
+    <header class="site-header">
+        <div class="container header-bar">
+            <div class="header-left">
+                <a href="./index.html" class="back-home-link">&larr; Back to Collection</a>
+            </div>
+
+            <a href="./index.html" class="logo-center">
+                <img src="imgs/parneka logo.jpeg" alt="Parneka Fab Logo" class="logo-img">
+                <span class="logo-wordmark">PARNEKA FAB</span>
+            </a>
+
+            <div class="header-right">
+                <nav class="scroll-nav">
+                    <a href="./index.html#designs-section">Designs</a>
+                    <a href="./index.html#faqs-section">FAQs</a>
+                    <a href="./index.html#contact-section">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="login-page-main">
+        <div class="login-box">
+            <h1>Login With OTP</h1>
+            <p class="login-subtitle">Please enter your 10 digit mobile number to access wholesale catalogs</p>
+
+            <form id="otp-login-form" action="#">
+                <div class="phone-input-group">
+                    <span class="country-code">+91</span>
+                    <input type="text" id="login-mobile" placeholder="Phone Number" minlength="10" maxlength="10" required>
+                </div>
+
+                <button type="submit" class="primary-amber-btn login-submit-btn">Request OTP</button>
+            </form>
+
+            <p class="otp-helper">A 4 digit OTP will be sent to your phone number</p>
+
+            <div id="otp-status-box" class="otp-feedback hidden-item">
+                <p id="otp-status-text"></p>
+            </div>
+
+            <div class="divider-line">
+                <span>Or Sign-in with</span>
+            </div>
+
+            <button type="button" id="toggle-email-login" class="email-signin-btn">Email</button>
+
+            <form id="email-login-form" class="email-subform hidden-item" action="#">
+                <input type="email" id="login-email" placeholder="Enter your business email" required>
+                <button type="submit" class="primary-amber-btn login-submit-btn">Continue with Email</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="cream-footer">
+        <div class="container footer-four-col">
+            <div>
+                <h4>Contact Us</h4>
+                <p>WhatsApp &amp; Call: <a href="tel:+919810211384">+91 9810211384</a></p>
+                <p>10:00 AM – 8:00 PM</p>
+
+                <h4 class="footer-subhead">Outlets</h4>
+                <p>E-61 &amp; E-63, Double Storey,<br>Dayanand Colony, Lajpat Nagar-4,<br>New Delhi</p>
+            </div>
+
+            <div>
+                <h4>Explore Collection</h4>
+                <ul>
+                    <li><a href="./index.html#designs-section">All Designs</a></li>
+                    <li><a href="./index.html#designs-section">Straight Kurtis</a></li>
+                    <li><a href="./index.html#designs-section">Festive Suit Sets</a></li>
+                    <li><a href="./index.html#designs-section">Silk Angrakha Sets</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Wholesale Support</h4>
+                <ul>
+                    <li><a href="./index.html#faqs-section">Minimum Order Quantity</a></li>
+                    <li><a href="./index.html#faqs-section">Price Range (₹350 - ₹2,550)</a></li>
+                    <li><a href="./index.html#faqs-section">Frequently Asked Questions</a></li>
+                    <li><a href="./index.html#contact-section">Store Locator</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Get Wholesale Updates</h4>
+                <p class="footer-note">Message us on WhatsApp to receive fresh catalog photos directly on your phone.</p>
+                <a href="https://wa.me/919810211384?text=Hello%20Parneka%20Fab,%20please%20add%20me%20to%20your%20wholesale%20catalog%20updates." target="_blank" class="primary-amber-btn footer-wa-btn">Join on WhatsApp &rarr;</a>
+                <p class="copyright-line">&copy; 2026 Parneka Fab. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
